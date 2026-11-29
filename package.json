@@ -32,7 +32,9 @@
     "test:toolchain": "node --test test/toolchain.test.mjs",
     "test:build": "node --test test/build.smoke.mjs",
     "verify:toolchain": "npm run generate:check && npm run build && npm run test:toolchain && npm run test:build",
-    "codegen:browser": "playwright codegen"
+    "codegen:browser": "playwright codegen",
+    "acceptance": "node scripts/acceptance.mjs",
+    "acceptance:ai": "node scripts/acceptance-ai.mjs"
   },
   "keywords": [],
   "author": "",
